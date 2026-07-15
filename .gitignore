@@ -5,5 +5,5 @@ ENV/
 **/__pycache__/
 *.pyc
 
-Teen_Mental_Health_Dataset.csv
+data/
 *.csv
