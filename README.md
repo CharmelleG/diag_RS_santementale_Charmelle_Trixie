@@ -1,14 +1,14 @@
-## Breaf 11 : Impact des RS sur la santé mentale chez les jeunesggi
+## Breaf 11 : Impact des RS sur la oproductivité et le bien-être au travail
 
-Ce projet de diagnostic pré-ML étudie l'impact des réseaux sociaux sur la santé mentale des adolescents pour le Ministère de l'Éducation.
+Ce projet de diagnostic pré-ML étudie la relation entre l'usage des outils numériques, la productivité et la santé mentale des actifs (18-65 ans) pour la SG. Nous nettoyons avec Pandas et structurons un dataset de 30 000 utilisateurs afin de révéler les facteurs clés qui déclenchent le burnout et nuisent à la productivité.
 
 # Contexte Métier
 
-**Client** :  La Maison des Jeunes de France
+**Client** : La Direction des RH de la SG
 
-**Problématique** : Problématique : Dans quelle mesure la fréquence d'utilisation et le type de plateforme (TikTok, Instagram, etc.) impactent_ils la santé mentale chez les jeunes adultes, et sur quels leviers l'association doit-elle prioriser ses futures campagnes de prévention ?
+**Problématique** : "Dans quelle mesure l'hyperconnexion et l'exposition aux notifications numériques altèrent-elles la productivité réelle des actifs et favorisent-elles le burnout ? Comment ce diagnostic peut-il aider les entreprises à concevoir des politiques de prévention à la détox digitale ?"
 
-**Source dataset** : https://www.kaggle.com/datasets/sunil123kumar/social-media-impact-on-mental-health
+**Source dataset** : https://www.kaggle.com/datasets/mahdimashayekhi/social-media-vs-productivity
 
 # Structure du Projet
 
