@@ -4,7 +4,7 @@ Ce projet de diagnostic pré-ML étudie l'impact des réseaux sociaux sur la san
 
 # Contexte Métier
 
-**Client** :  La Maison des Jeunes
+**Client** :  La Maison des Jeunes de France
 
 **Problématique** : Problématique : Dans quelle mesure la fréquence d'utilisation et le type de plateforme (TikTok, Instagram, etc.) impactent_ils la santé mentale chez les jeunes adultes, et sur quels leviers l'association doit-elle prioriser ses futures campagnes de prévention ?
 
