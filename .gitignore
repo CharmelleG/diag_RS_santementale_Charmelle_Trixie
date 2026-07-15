@@ -1,0 +1,9 @@
+.new_env/
+venv/
+ENV/
+
+**/__pycache__/
+*.pyc
+
+Teen_Mental_Health_Dataset.csv
+*.csv
