@@ -18,6 +18,15 @@ Ce projet de diagnostic pré-ML étudie la relation entre l'usage des outils num
 * `plan_repartition.md` : Organisation et rôles au sein du binôme.
 * `suivi.md` : Journal de bord et arbitrages du projet.
 
+## Etape 2 - Stratégie et exécution du nettoyage (sur le CSV brut)
+
+Nous avons choisi de conserver toutes les colonnes, car elles pouvaient toutes apporter des informations utiles pour répondre à la problématique.
+
+La décision la plus discutable concernait le traitement des valeurs manquantes. Nous les avons remplacées par la moyenne afin de conserver toutes les observations. Cependant, la moyenne est sensible aux valeurs extrêmes et peut donc biaiser les résultats. Nous avons envisagé d'utiliser les valeurs précédentes, mais cette méthode n'était pas adaptée puisque chaque ligne correspond à un individu différent. La médiane aurait été un meilleur choix, car elle est moins influencée par les valeurs extrêmes et aurait permis d'obtenir un diagnostic plus fiable.
+
+Nous avons également arrondi les valeurs numériques à deux décimales afin d'améliorer la lisibilité, sans impact significatif sur les analyses. En revanche, nous avons choisi de conserver les heures sous forme décimale plutôt que de les convertir au format HH:MM, afin de préserver leur utilisation pour les calculs statistiques (moyennes, corrélations, régressions).
+
+
 ## Analyse Exploratoire & Limites du Dataset
 
 ### 1. Analyse des résultats & problématique métier
@@ -43,10 +52,3 @@ Plusieurs résultats statistiques nous amènent à déduire que ce dataset est a
 ### Conclusion
 Notre analyse répond à la problématique en démontrant qu'il n'existe aucun lien mesurable entre l'exposition numérique et la dégradation de la santé mentale ou de la productivité dans ce jeu de données. Nous allons quand même appliquer nos modèles de Machine Learning dessus pour voir si des algorithmes plus complexes (non-linéaires) arrivent à déceler des relations cachées que de simples corrélations n'ont pas pu voir.
 
-## Etape 2 - Stratégie et exécution du nettoyage (sur le CSV brut)
-
-Nous avons choisi de conserver toutes les colonnes, car elles pouvaient toutes apporter des informations utiles pour répondre à la problématique.
-
-La décision la plus discutable concernait le traitement des valeurs manquantes. Nous les avons remplacées par la moyenne afin de conserver toutes les observations. Cependant, la moyenne est sensible aux valeurs extrêmes et peut donc biaiser les résultats. Nous avons envisagé d'utiliser les valeurs précédentes, mais cette méthode n'était pas adaptée puisque chaque ligne correspond à un individu différent. La médiane aurait été un meilleur choix, car elle est moins influencée par les valeurs extrêmes et aurait permis d'obtenir un diagnostic plus fiable.
-
-Nous avons également arrondi les valeurs numériques à deux décimales afin d'améliorer la lisibilité, sans impact significatif sur les analyses. En revanche, nous avons choisi de conserver les heures sous forme décimale plutôt que de les convertir au format HH:MM, afin de préserver leur utilisation pour les calculs statistiques (moyennes, corrélations, régressions).
