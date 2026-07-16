@@ -28,13 +28,13 @@ print(df.describe())
 
 print(df.isnull().sum())
 
-df['daily_social_media_time'] = df['daily_social_media_time'].fillna(df['daily_social_media_time'].mean())
+df['daily_social_media_time'] = df['daily_social_media_time'].fillna(df['daily_social_media_time'].median())
 
-df['perceived_productivity_score'] = df['perceived_productivity_score'].fillna(df['perceived_productivity_score'].mean())
+df['perceived_productivity_score'] = df['perceived_productivity_score'].fillna(df['perceived_productivity_score'].median())
 
-df['actual_productivity_score'] = df['actual_productivity_score'].fillna(df['actual_productivity_score'].mean())
+df['actual_productivity_score'] = df['actual_productivity_score'].fillna(df['actual_productivity_score'].median())
 
-df['stress_level'] = df['stress_level'].fillna(df['stress_level'].mean())
+df['stress_level'] = df['stress_level'].fillna(df['stress_level'].median())
 
 df['sleep_hours'] = df['sleep_hours'].apply(parse_time_to_hours)
 
@@ -42,11 +42,11 @@ df['screen_time_before_sleep'] = df['screen_time_before_sleep'].apply(parse_time
 
 df['work_hours_per_day'] = df['work_hours_per_day'].apply(parse_time_to_hours)
 
-df['sleep_hours'] = df['sleep_hours'].fillna(df['sleep_hours'].mean())
+df['sleep_hours'] = df['sleep_hours'].fillna(df['sleep_hours'].median())
 
-df['screen_time_before_sleep'] = df['screen_time_before_sleep'].fillna(df['screen_time_before_sleep'].mean())
+df['screen_time_before_sleep'] = df['screen_time_before_sleep'].fillna(df['screen_time_before_sleep'].median())
 
-df['job_satisfaction_score'] = df['job_satisfaction_score'].fillna(df['job_satisfaction_score'].mean())
+df['job_satisfaction_score'] = df['job_satisfaction_score'].fillna(df['job_satisfaction_score'].median())
 
 print(df.isnull().sum())
 
