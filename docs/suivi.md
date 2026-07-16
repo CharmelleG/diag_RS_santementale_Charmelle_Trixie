@@ -1,13 +1,13 @@
-#suivi.md
+# suivi.md
 
-##A FAIRE 
+# #A FAIRE 
 
 Modélisation relationnelle, chargement et extraction SQL
 
-##EN COURS
+## EN COURS
 
 Analyse.py, fiche de pilotage de mission 
 
-##TERMINER
+## TERMINER
 
 Nettoyage.py, plan de répartition
