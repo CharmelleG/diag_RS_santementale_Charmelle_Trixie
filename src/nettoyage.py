@@ -44,3 +44,7 @@ df['screen_time_before_sleep'] = (df['screen_time_before_sleep'].astype(int)).as
 df['weekly_offline_hours'] = (df['weekly_offline_hours'].astype(int)).astype(str).str.zfill(2) + ':' + ((df['weekly_offline_hours'] % 1 * 60).round(0).astype(int)).astype(str).str.zfill(2)
 
 print(df.duplicated().sum())
+
+df = df.drop_duplicates().copy()
+
+df.to_csv("social_media_vs_productivity_clean.csv", index=False)
