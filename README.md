@@ -18,7 +18,7 @@ Ce projet de diagnostic pré-ML étudie la relation entre l'usage des outils num
 * `plan_repartition.md` : Organisation et rôles au sein du binôme.
 * `suivi.md` : Journal de bord et arbitrages du projet.
 
-#Etape 2 - Stratégie et exécution du nettoyage (sur le CSV brut)
+# Etape 2 - Stratégie et exécution du nettoyage (sur le CSV brut)
 
 Nous avons choisi de conserver toutes les colonnes, car elles pouvaient toutes apporter des informations utiles pour répondre à la problématique.
 
