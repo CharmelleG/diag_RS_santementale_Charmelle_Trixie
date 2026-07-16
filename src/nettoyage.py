@@ -1,6 +1,25 @@
-import pandas as pd 
+import pandas as pd
 
-df = pd.read_csv('social_media_vs_productivity.csv', sep=',')
+
+def parse_time_to_hours(value):
+    if pd.isna(value):
+        return pd.NA
+    if isinstance(value, str) and ':' in value:
+        parts = value.split(':')
+        if len(parts) == 2:
+            try:
+                hours = int(parts[0])
+                minutes = int(parts[1])
+                return hours + minutes / 60
+            except ValueError:
+                return pd.NA
+    try:
+        return float(value)
+    except (ValueError, TypeError):
+        return pd.NA
+
+
+df = pd.read_csv('data/social_media_vs_productivity.csv', sep=',')
 
 print(df.shape)
 print(df.head())
@@ -16,6 +35,12 @@ df['perceived_productivity_score'] = df['perceived_productivity_score'].fillna(d
 df['actual_productivity_score'] = df['actual_productivity_score'].fillna(df['actual_productivity_score'].mean())
 
 df['stress_level'] = df['stress_level'].fillna(df['stress_level'].mean())
+
+df['sleep_hours'] = df['sleep_hours'].apply(parse_time_to_hours)
+
+df['screen_time_before_sleep'] = df['screen_time_before_sleep'].apply(parse_time_to_hours)
+
+df['work_hours_per_day'] = df['work_hours_per_day'].apply(parse_time_to_hours)
 
 df['sleep_hours'] = df['sleep_hours'].fillna(df['sleep_hours'].mean())
 
@@ -38,13 +63,8 @@ df['screen_time_before_sleep'] = df['screen_time_before_sleep'].round(2)
 df['weekly_offline_hours'] = df['weekly_offline_hours'].round(2)
 df['job_satisfaction_score'] = df['job_satisfaction_score'].round(2)
 
-df['work_hours_per_day'] = (df['work_hours_per_day'].astype(int)).astype(str).str.zfill(2) + ':' + ((df['work_hours_per_day'] % 1 * 60).round(0).astype(int)).astype(str).str.zfill(2)
-df['sleep_hours'] = (df['sleep_hours'].astype(int)).astype(str).str.zfill(2) + ':' + ((df['sleep_hours'] % 1 * 60).round(0).astype(int)).astype(str).str.zfill(2)
-df['screen_time_before_sleep'] = (df['screen_time_before_sleep'].astype(int)).astype(str).str.zfill(2) + ':' + ((df['screen_time_before_sleep'] % 1 * 60).round(0).astype(int)).astype(str).str.zfill(2)
-df['weekly_offline_hours'] = (df['weekly_offline_hours'].astype(int)).astype(str).str.zfill(2) + ':' + ((df['weekly_offline_hours'] % 1 * 60).round(0).astype(int)).astype(str).str.zfill(2)
-
 print(df.duplicated().sum())
 
 df = df.drop_duplicates().copy()
 
-df.to_csv("social_media_vs_productivity_clean.csv", index=False)
+df.to_csv('data/social_media_vs_productivity_clean.csv', index=False)
