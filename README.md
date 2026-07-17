@@ -26,6 +26,8 @@ La décision la plus discutable concernait le traitement des valeurs manquantes.
 
 Nous avons également arrondi les valeurs numériques à deux décimales afin d'améliorer la lisibilité, sans impact significatif sur les analyses. En revanche, nous avons choisi de conserver les heures sous forme décimale plutôt que de les convertir au format HH:MM, afin de préserver leur utilisation pour les calculs statistiques (moyennes, corrélations, régressions).
 
+Enfin, concernant les valeurs aberrantes, nous pensions au départ qu'il n'y en avait pas après une inspection visuelle des données. Cependant, les premières analyses ont montré que certaines valeurs extrêmes pouvaient influencer les résultats. Nous avons donc décidé de les détecter et de les supprimer à l'aide de la méthode de l'IQR (Interquartile Range). Cette méthode, basée sur les quartiles, est plus robuste que les approches utilisant la moyenne et l'écart-type. Elle permet de limiter l'influence des valeurs extrêmes et d'obtenir des analyses statistiques et des modèles plus fiables.
+
 
 ## Analyse Exploratoire & Limites du Dataset
 
@@ -51,4 +53,3 @@ Plusieurs résultats statistiques nous amènent à déduire que ce dataset est a
 
 ### Conclusion
 Notre analyse répond à la problématique en démontrant qu'il n'existe aucun lien mesurable entre l'exposition numérique et la dégradation de la santé mentale ou de la productivité dans ce jeu de données. Nous allons quand même appliquer nos modèles de Machine Learning dessus pour voir si des algorithmes plus complexes (non-linéaires) arrivent à déceler des relations cachées que de simples corrélations n'ont pas pu voir.
-
