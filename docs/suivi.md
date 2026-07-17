@@ -1,13 +1,24 @@
-# suivi.md
+**Suivi de Projet & Historique**
 
-## A FAIRE
+**Historique des Démarches**
 
-Modélisation relationnelle, chargement et extraction SQL
+**Changement de Dataset**: abandon du premier jeu de données car il était déjà trop propre. Choix d'un nouveau dataset brut pour réaliser un vrai nettoyage.
 
-## EN COURS
+**Nettoyage & Analyse**: filtrage des plages réalistes (sommeil/écrans), traitement des données et analyse exploratoire révélant la nature synthétique du dataset.
 
-Fiche de pilotage de mission
+**Modélisation & DBeaver**: restructuration en modèle relationnel (tables Individu, Productivity, etc.) et injection réussie des données.
 
-## TERMINER
+**État d'avancement des Tâches**
 
-Nettoyage.py, plan de répartition, Analyse.py
+🔴 À FAIRE
+Mise en propre finale : Relecture globale, harmonisation des livrables et finalisation de la documentation pour la soutenance.
+
+🟡 EN COURS
+Requêtes SQL : Finalisation de l'écriture et du commentaire des requêtes pour l'équipe BI.
+
+Fiche de pilotage de mission : Rédaction finale des rôles, du planning et des arbitrages métiers/techniques.
+
+🟢 TERMINÉ
+Nettoyage.py & Analyse.py : scripts de traitement et d'analyse exploratoire terminés.
+
+Plan de répartition : Attribution des rôles des membres du groupe validée.
