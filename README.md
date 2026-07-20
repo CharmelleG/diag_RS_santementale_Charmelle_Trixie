@@ -122,3 +122,10 @@ Nos requêtes se divisent en deux catégories bien distinctes : les analyses ind
 ****Le nombre de personnes très productives malgré plus de 5h d'écrans**** : Elle est intéressante pour chercher les "exceptions" (ceux qui résistent très bien à la surexposition numérique), mais elle ne donne pas une tendance générale exploitable pour la majorité des salariés.
 
 **Conclusion**: Contrairement aux idées reçues, l'analyse croisée des données révèle que le burnout et les baisses de productivité ne sont pas mathématiquement corrélés à la surexposition numérique ou au temps d'écran quotidien. L'ensemble des requêtes démontre ainsi que la détresse psychologique dépend de facteurs bien plus complexes que le simple usage des réseaux sociaux, invitant à chercher d'autres leviers pour expliquer les risques psycho-sociaux.
+
+
+## Question d'analyse pilotage de mission
+
+L'arbitrage sur lequel nous avons le plus hésité concernait le choix de conserver ou non notre Dataset. Lors de nos analyses exploratoires réalisées avec Python, nous nous sommes rendu compte que les résultats obtenus ne permettaient pas de répondre clairement à notre problématique initiale. Par exemple, nous n'avons pas observé de différences significatives de productivité selon les différentes heures d'utilisation des réseaux sociaux.
+
+Nous avons donc envisagé de changer de Dataset. Cependant, après avoir échangé avec notre formatrice, celle-ci nous a confirmé que cette situation était normale et que d'autres groupes rencontraient les mêmes difficultés. Nous avons donc décidé de conserver notre Dataset, mais de modifier notre problématique afin qu'elle soit en adéquation avec les résultats observés. Ce choix nous a permis de maintenir un travail cohérent tout en nous appuyant sur les données disponibles.
