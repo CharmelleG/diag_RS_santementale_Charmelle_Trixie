@@ -81,3 +81,6 @@ L'analyse exploratoire prouve qu'il n'existe aucun lien linéaire mesurable dans
 
 **Pourquoi continuer vers le Machine Learning ?**
 Nous allons utiliser ce dataset comme un crash test. L'objectif sera de vérifier si des algorithmes avancés non-linéaires parviennent à détecter des micro-relations et des patterns complexes cachés là où les statistiques traditionnelles ne voient que du bruit aléatoire.
+
+
+## Questions d'analyses SQL
