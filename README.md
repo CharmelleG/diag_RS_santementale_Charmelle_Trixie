@@ -83,3 +83,42 @@ Nous allons utiliser ce dataset comme un crash test. L'objectif sera de vérifie
 
 
 ## Questions d'analyses SQL
+**Justification du choix du schéma relationnel : modèle en étoile**
+Initialement, toutes les informations étaient écrites sur une seule ligne pour chaque personne. Avec ce schéma, on a séparé les informations dans plusieurs petits tableaux. C'est beaucoup plus simple à manipuler pour trois raisons :
+
+***Pouréviter les répétitions*** : Au lieu d'écrire 500 fois "RH" ou "Instagram" en toutes lettres dans la base de données, on l'écrit une seule fois dans un tableau dédié. On le relie à l'ID de l'invidu concerné. La base de données est beaucoup plus légère et prend moins de place.
+
+***Garantir l'ntégrité des données*** : Pour faciliter les modifications, si on veut corriger le nom d'un métier (par exemple, transformer "Data Analyst" en "Analyste de données"), on change la ligne une seule fois dans le tableau des métiers. l'action se fait en une seule manipulation dans la table dédiée. Cela supprime les risques d'incohérence et les fautes de frappe sur des milliers de profils.
+
+***Modularité des requêtes*** : modèle permet de ne charger en mémoire que les données nécessaires. L'analyse des tranches de temps d'écran s'exécute par exemple de manière isolée sur la table Productivity, sans avoir à mobiliser inutilement les données d'identité des individus.
+
+**Arguments en faveur du maintien d'une table unique**
+Bien que le modèle relationnel soit plus rigoureux, le choix de conserver une table unique aurait pu se justifier par les arguments suivants :
+
+***Suppression du coût des jointures*** : Les opérations de JOIN sont complexes et nécessitent beaucoup ressources de calcul. Sur des volumes des milliers de données, une table unique évite ces liaisons et permet des lectures directes et rapides.
+
+***Adéquation avec les outils de Data Science et de Business Intelligence*** : Les bibliothèques d'analyse (comme Pandas en Python) ou les logiciels de dashboarding (Power BI, Tableau) consomment nativement des fichiers plats. Garder une table unique évite d'avoir à ré-assembler les dimensions via SQL avant d'alimenter les visualisations.
+
+***Simplicité et rapidité de mise en œuvre*** : Pour un jeu de données de taille restreinte, la création des clés étrangères et la configuration des contraintes via l'interface graphique représentent une charge de travail qui dépasse parfois le gain réel d'espace de stockage.
+
+**Analyse et hiérarchisation des requêtes**
+
+Nos requêtes se divisent en deux catégories bien distinctes : les analyses indispensables au diagnostic et les analyses secondaires de contexte.
+
+***Les requêtes indispensables au diagnostic (Cœur du sujet)*** : Ce sont les requêtes opérationnelles, celles qui permettent de comprendre le problème et de proposer des plans d'action ciblés.
+
+****La corrélation bien-être numérique (impact des applications de focus)**** :C'est la plus importante pour l'aide à la décision. En comparant le stress et la productivité selon l'utilisation ou non d'outils de concentration, elle permet de valider scientifiquement si les solutions de bien-être numérique fonctionnent. Elle dicte directement les recommandations RH.
+
+****La vue d'ensemble filtrée sur les profils à risque**** : Elle sert de système d'alerte. En isolant uniquement les individus en situation de crise absolue (plus de 10 jours de burnout par mois), elle cartographie précisément les populations en souffrance (âge, sexe, métier, plateforme) pour permettre des interventions managériales urgentes.
+
+****La productivité moyenne par métier**** : Indispensable pour la segmentation de l'entreprise. C'est elle qui met en valeur l'utilité de notre schéma relationnel puisqu'elle fusionne trois tables (Productivity, Individu et Job_Type) pour identifier précisément quels secteurs d'activité affichent les baisses de performance les plus critiques.
+
+***Les requêtes secondaires*** : Ce sont des requêtes utiles pour introduire le sujet ou apporter des nuances, mais elles ne permettent pas de poser un diagnostic d'action direct.
+
+****L'analyse des usages généraux par secteur professionnel****: Elle permet de dresser un panorama global en montrant qui passe le plus de temps sur les écrans (comme le secteur IT). Cependant, elle reste en surface car elle mesure une satisfaction générale plutôt que des indicateurs de détresse psychologique profonde.
+
+****L'impact du temps d'écran par tranches**** : Cette requête montre que la productivité reste quasiment identique pour tous les profils, balayant ainsi l'idée reçue qu'une forte exposition aux écrans ferait chuter les performances. Elle met en évidence que le temps quotidien passé sur les réseaux sociaux n'est pas un facteur déterminant pour expliquer les variations de productivité dans l'échantillon.
+
+****Le nombre de personnes très productives malgré plus de 5h d'écrans**** : Elle est intéressante pour chercher les "exceptions" (ceux qui résistent très bien à la surexposition numérique), mais elle ne donne pas une tendance générale exploitable pour la majorité des salariés.
+
+**Conclusion**: Contrairement aux idées reçues, l'analyse croisée des données révèle que le burnout et les baisses de productivité ne sont pas mathématiquement corrélés à la surexposition numérique ou au temps d'écran quotidien. L'ensemble des requêtes démontre ainsi que la détresse psychologique dépend de facteurs bien plus complexes que le simple usage des réseaux sociaux, invitant à chercher d'autres leviers pour expliquer les risques psycho-sociaux.
