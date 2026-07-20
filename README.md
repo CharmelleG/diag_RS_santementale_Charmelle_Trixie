@@ -1,10 +1,10 @@
 ## Breaf 11 : Impact des RS sur la oproductivité et le bien-être au travail
 
-Ce projet de diagnostic pré-ML étudie la relation entre l'usage des outils numériques, la productivité et la santé mentale des actifs (18-65 ans) pour la SG. Nous nettoyons avec Pandas et structurons un dataset de 30 000 utilisateurs afin de révéler les facteurs clés qui déclenchent le burnout et nuisent à la productivité.
+Ce projet de diagnostic pré-ML étudie la relation entre l'usage des outils numériques, la productivité et la santé mentale des actifs (18-65 ans) pour Numeris Conseil. Nous nettoyons avec Pandas et structurons un dataset de 30 000 utilisateurs afin de révéler les facteurs clés qui déclenchent le burnout et nuisent à la productivité.
 
 # Contexte Métier
 
-**Client** : La Direction des RH de la SG
+**Client** : La Direction des RH de Numeris Conseil 
 [text](../../../AppData/Roaming/DBeaverData/workspace6/General/Scripts/requetes_sql)
 **Problématique** : Dans quelle mesure l'hyperconnexion et l'exposition aux notifications numériques altèrent-elles la productivité réelle des actifs et favorisent-elles le burnout ? Comment ce diagnostic peut-il aider les entreprises à concevoir des politiques de prévention à la détox digitale ?
 
