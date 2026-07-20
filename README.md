@@ -28,7 +28,6 @@ Nous avons également arrondi les valeurs numériques à deux décimales afin d'
 
 Enfin, concernant les valeurs aberrantes, nous pensions au départ qu'il n'y en avait pas après une inspection visuelle des données. Cependant, les premières analyses ont montré que certaines valeurs extrêmes pouvaient influencer les résultats. Nous avons donc décidé de les détecter et de les supprimer à l'aide de la méthode de l'IQR (Interquartile Range). Cette méthode, basée sur les quartiles, est plus robuste que les approches utilisant la moyenne et l'écart-type. Elle permet de limiter l'influence des valeurs extrêmes et d'obtenir des analyses statistiques et des modèles plus fiables.
 
-
 ## Analyse Exploratoire & Limites du Dataset
 
 ### 1. Analyse des résultats & problématique métier
@@ -43,7 +42,7 @@ Après application d'un pipeline complet de nettoyage (filtrage des valeurs aber
 
 ### 2. Posture Critique & Reformulation de la Problématique
 
-Bien que notre démarche réponde directement à la problématique posée, l'analyse exploratoire nous amène à formuler une conclusion critique sur le jeu de données lui-même. 
+Bien que notre démarche réponde directement à la problématique posée, l'analyse exploratoire nous amène à formuler une conclusion critique sur le jeu de données lui-même.
 
 Plusieurs résultats statistiques nous amènent à déduire que ce dataset est artificiel (synthétique) et généré de façon aléatoire, sans reproduire de réels comportements humains :
 
