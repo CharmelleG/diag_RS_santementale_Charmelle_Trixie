@@ -4,4 +4,4 @@
 SELECT COUNT(*) as nb_individus
 FROM productivity
 WHERE daily_social_media_time > 5
-  AND actual_productivity >= 7
+  AND actual_productivity_score >= 7

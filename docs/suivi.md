@@ -11,14 +11,18 @@
 **État d'avancement des Tâches**
 
 🔴 À FAIRE
-Mise en propre finale : Relecture globale, harmonisation des livrables et finalisation de la documentation pour la soutenance.
+
 
 🟡 EN COURS
-Requêtes SQL : Finalisation de l'écriture et du commentaire des requêtes pour l'équipe BI.
 
-Fiche de pilotage de mission : Rédaction finale des rôles, du planning et des arbitrages métiers/techniques.
 
 🟢 TERMINÉ
 Nettoyage.py & Analyse.py : scripts de traitement et d'analyse exploratoire terminés.
 
 Plan de répartition : Attribution des rôles des membres du groupe validée.
+
+Requêtes SQL : Finalisation de l'écriture et du commentaire des requêtes pour l'équipe BI.
+
+Fiche de pilotage de mission : Rédaction finale des rôles, du planning et des arbitrages métiers/techniques.
+
+Mise en propre finale : Relecture globale, harmonisation des livrables et finalisation de la documentation pour la soutenance.

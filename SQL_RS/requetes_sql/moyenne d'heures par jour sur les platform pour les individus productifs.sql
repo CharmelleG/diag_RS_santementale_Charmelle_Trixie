@@ -2,4 +2,4 @@
 
 SELECT avg(daily_social_media_time) AS total_heures
 FROM Productivity
-WHERE actual_productivity_score >= 7;
+WHERE actual_productivity >= 7;
