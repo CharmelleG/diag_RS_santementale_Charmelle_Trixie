@@ -1,4 +1,4 @@
-## Breaf 11 : Impact des RS sur la oproductivité et le bien-être au travail
+## Bref 11 : Impact des RS sur la oproductivité et le bien-être au travail
 
 Ce projet de diagnostic pré-ML étudie la relation entre l'usage des outils numériques, la productivité et la santé mentale des actifs (18-65 ans) pour Numeris Conseil. Nous nettoyons avec Pandas et structurons un dataset de 30 000 utilisateurs afin de révéler les facteurs clés qui déclenchent le burnout et nuisent à la productivité.
 
