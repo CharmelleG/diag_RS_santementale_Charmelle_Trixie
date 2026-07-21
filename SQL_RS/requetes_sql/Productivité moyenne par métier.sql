@@ -1,7 +1,7 @@
 --- Requête : Productivité moyenne de chaque métier
 SELECT
     j.Job_Type,
-    AVG(p.actual_productivity) AS productivite_moyenne
+    AVG(p.actual_productivity_score) AS productivite_moyenne
 FROM Productivity p
 JOIN Individu i
     ON p.Productivity_id = i.id
