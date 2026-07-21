@@ -1,11 +1,10 @@
-## Breaf 11 : Impact des RS sur la oproductivité et le bien-être au travail
+## Bref 11 : Impact des RS sur la oproductivité et le bien-être au travail
 
 Ce projet de diagnostic pré-ML étudie la relation entre l'usage des outils numériques, la productivité et la santé mentale des actifs (18-65 ans) pour Numeris Conseil. Nous nettoyons avec Pandas et structurons un dataset de 30 000 utilisateurs afin de révéler les facteurs clés qui déclenchent le burnout et nuisent à la productivité.
 
 # Contexte Métier
 
 **Client** : La Direction des RH de Numeris Conseil 
-[text](../../../AppData/Roaming/DBeaverData/workspace6/General/Scripts/requetes_sql)
 **Problématique** : Dans quelle mesure l'hyperconnexion et l'exposition aux notifications numériques altèrent-elles la productivité réelle des actifs et favorisent-elles le burnout ? Comment ce diagnostic peut-il aider les entreprises à concevoir des politiques de prévention à la détox digitale ?
 
 **Source dataset** : https://www.kaggle.com/datasets/mahdimashayekhi/social-media-vs-productivity
@@ -22,9 +21,9 @@ Ce projet de diagnostic pré-ML étudie la relation entre l'usage des outils num
 
 Nous avons choisi de conserver toutes les colonnes, car elles pouvaient toutes apporter des informations utiles pour répondre à la problématique.
 
-La décision la plus discutable concernait le traitement des valeurs manquantes. Nous les avons remplacées par la moyenne afin de conserver toutes les observations. Cependant, la moyenne est sensible aux valeurs extrêmes et peut donc biaiser les résultats. Nous avons envisagé d'utiliser les valeurs précédentes, mais cette méthode n'était pas adaptée puisque chaque ligne correspond à un individu différent. La médiane aurait été un meilleur choix, car elle est moins influencée par les valeurs extrêmes et aurait permis d'obtenir un diagnostic plus fiable.
+La décision la plus discutable concernait le traitement des valeurs manquantes. Cependant, la moyenne est sensible aux valeurs extrêmes et peut donc biaiser les résultats. Nous avons envisagé d'utiliser les valeurs précédentes, mais cette méthode n'était pas adaptée puisque chaque ligne correspond à un individu différent. La médiane été un meilleur choix, car elle est moins influencée par les valeurs extrêmes et aurait permis d'obtenir un diagnostic plus fiable.
 
-Nous avons également arrondi les valeurs numériques à deux décimales afin d'améliorer la lisibilité, sans impact significatif sur les analyses. En revanche, nous avons choisi de conserver les heures sous forme décimale plutôt que de les convertir au format HH:MM, afin de préserver leur utilisation pour les calculs statistiques (moyennes, corrélations, régressions).
+Nous avons également arrondi les valeurs numériques à deux décimales afin d'améliorer la lisibilité, sans impact significatif sur les analyses. En revanche, nous avons choisi pour les heures sous forme décimale de les convertir au format HH:MM, afin de pouvoir les utiliser correctement pour les calculs statistiques (moyennes, corrélations, régressions).
 
 Enfin, concernant les valeurs aberrantes, nous pensions au départ qu'il n'y en avait pas après une inspection visuelle des données. Cependant, les premières analyses ont montré que certaines valeurs extrêmes pouvaient influencer les résultats. Nous avons donc décidé de les détecter et de les supprimer à l'aide de la méthode de l'IQR (Interquartile Range). Cette méthode, basée sur les quartiles, est plus robuste que les approches utilisant la moyenne et l'écart-type. Elle permet de limiter l'influence des valeurs extrêmes et d'obtenir des analyses statistiques et des modèles plus fiables.
 
