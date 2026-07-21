@@ -5,7 +5,7 @@ Ce projet de diagnostic pré-ML étudie la relation entre l'usage des outils num
 # Contexte Métier
 
 **Client** : La Direction des RH de Numeris Conseil 
-[text](../../../AppData/Roaming/DBeaverData/workspace6/General/Scripts/requetes_sql)
+(../../../AppData/Roaming/DBeaverData/workspace6/General/Scripts/requetes_sql)
 **Problématique** : Dans quelle mesure l'hyperconnexion et l'exposition aux notifications numériques altèrent-elles la productivité réelle des actifs et favorisent-elles le burnout ? Comment ce diagnostic peut-il aider les entreprises à concevoir des politiques de prévention à la détox digitale ?
 
 **Source dataset** : https://www.kaggle.com/datasets/mahdimashayekhi/social-media-vs-productivity
