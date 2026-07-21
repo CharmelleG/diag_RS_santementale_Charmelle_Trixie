@@ -23,6 +23,10 @@ def parse_time_to_hours(value):
 df = pd.read_csv('data/social_media_vs_productivity.csv', sep=',')
 
 print("Shape initial :", df.shape)
+print(df.head())
+print(df.describe())
+print(df.isna().sum())
+print(df.duplicated())
 
 df['daily_social_media_time'] = df['daily_social_media_time'].fillna(df['daily_social_media_time'].median())
 df['perceived_productivity_score'] = df['perceived_productivity_score'].fillna(df['perceived_productivity_score'].median())
