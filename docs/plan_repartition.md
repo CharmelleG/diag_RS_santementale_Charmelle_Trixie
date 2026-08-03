@@ -1,7 +1,11 @@
-# Plan de répartition
+## 👥 Collaboration & Répartition du travail
 
-Rôle — Membre | Mission | fichier
+Projet réalisé en binôme par :
+**Charmelle** ([@CharmelleG](https://github.com/CharmelleG))
+**Trixie** ([@TrixieJoyce](https://github.com/TrixieJoyce))
 
-A — Charmelle | cadrage mission , Analyse exploratoire, Question d'analyse, Modélisation relationnelle, chargement et extraction SQL | README.md, analyse.py
+| Membre | Missions principales | Fichiers associés |
+| :--- | :--- | :--- |
+| **Charmelle** | Cadrage de la mission, analyse exploratoire (EDA), questions d'analyse, modélisation relationnelle, chargement et extraction SQL | 'analyse.py', 'README.md','suivi.md', 'plan_repartition.md'
 
-B — Trixie | cadrage mission, Nettoyage de fichier, Question d'analyse, Modélisation relationnelle | plan_repartition, nettoyage.py, README.md
+| **Trixie** | Cadrage de la mission, nettoyage des données, questions d'analyse, modélisation relationnelle | 'nettoyage.py', 'plan_repartition.md', `README.md'
